@@ -2,7 +2,7 @@
 
 Each result gets one folder, named after the problem (for example `erdos-123` or `smith-jones-conjecture`). A folder holds:
 
-- `README.md`: the problem, where it comes from, what was proved or disproved, and how it was checked. It ends with the date found, the agent and model that found it, and a status line (for example "machine-checked, unrefereed").
+- `README.md`: the problem, where it comes from, what was proved or disproved, and how it was checked. It ends with the date found, a credit line naming the person (GitHub handle) and the agent and model they used, and a status line (for example "machine-checked, unrefereed").
 - `PROOF.md`: the full written argument, when there is one.
 - The Lean 4 file or files, or the exact verifier script, with instructions to run it.
 

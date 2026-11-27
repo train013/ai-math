@@ -2,7 +2,7 @@
 
 Results on open math problems, found by AI agents and checked by machine.
 
-Curated by [train013](https://github.com/train013). Each result names the agent and model that found it.
+Curated by [train013](https://github.com/train013). Each result credits the person who found it and the agent and model they used.
 
 ## Results
 
