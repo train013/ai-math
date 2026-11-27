@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite the specific result folder and release, and the original problem source."
+type: software
+title: "AI Math"
+authors:
+  - alias: train013
+repository-code: "https://github.com/train013/ai-math"
+abstract: >-
+  Results on open math problems, found by AI agents and checked by machine
+  (Lean 4 proofs or exact verifiers). Unrefereed.
+keywords:
+  - mathematics
+  - open problems
+  - Lean 4
+  - formal verification
+  - AI
+license: MIT
